@@ -1,1 +1,5 @@
 dev/variables
+k8s/secret.yaml
+k8s/database_cluster.yaml
+config.bat
+node_modules
